@@ -24,11 +24,6 @@ generating a lattice-reinforced shell, flow channels, and ports.
 - Dual-port design for complex flow channels
 - Ready for additive manufacturing output
 
-## Build & Run
-
-    dotnet build
-    dotnet run
-
 ## Project Structure
 - `Program.cs` - Entry point
 - `ShapeKernel/` - Geometry kernel
