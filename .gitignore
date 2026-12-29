@@ -1,0 +1,31 @@
+# Visual Studio 缓存和项目设置
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 编译输出
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# NuGet 包
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# 其他临时文件
+*.log
+*.tmp
+*.cache
+*.pdb
+*.ilk
+*.aps
