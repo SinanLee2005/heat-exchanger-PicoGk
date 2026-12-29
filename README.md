@@ -1,38 +1,35 @@
-\# 热交换器 - PicoGk
+﻿# Heat Exchanger - PicoGK
 
+A C# project for procedural geometric modeling of a heat exchanger based on PicoGK,
+generating a lattice-reinforced shell, flow channels, and ports.
 
+## Model Preview
 
-基于 PicoGK 的热交换器几何建模项目（C#），程序化生成带晶格结构的壳体、流道与管口。
+### Cutaway with Bracket
+![Cutaway with Bracket](images/cutaway-with-bracket.png)
 
+### Full Solid (without bracket)
+![Full Solid](images/full-solid.png)
 
+### Cutaway (without bracket)
+![Cutaway](images/cutaway.png)
 
-\## 模型预览
+### Transparent View (without bracket)
+![Transparent View](images/full-transparent.png)
 
+## Features
 
+- Procedural modeling with configurable parameters
+- Lattice structure for enhanced heat transfer
+- Dual-port design for complex flow channels
+- Ready for additive manufacturing output
 
-\### 带支架剖面
+## Build & Run
 
-!\[带支架剖面](images/cutaway-with-bracket.png)
+    dotnet build
+    dotnet run
 
-
-
-\### 整体外观（无支架）
-
-!\[完整外观](images/full-solid.png)
-
-
-
-\### 剖面结构（无支架）
-
-!\[剖面](images/cutaway.png)
-
-
-
-\### 透明透视（无支架）
-
-!\[透明透视](images/full-transparent.png)
-
-
-
-\## 构建与运行
-
+## Project Structure
+- `Program.cs` - Entry point
+- `ShapeKernel/` - Geometry kernel
+- `heat.csproj` / `heat.slnx` - Project & solution files
